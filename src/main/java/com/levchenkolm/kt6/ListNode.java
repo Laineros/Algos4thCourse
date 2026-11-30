@@ -1,0 +1,10 @@
+package com.levchenkolm.kt6;
+
+public class ListNode {
+    public final int value;
+    public ListNode next;
+
+    public ListNode(int value) {
+        this.value = value;
+    }
+}
